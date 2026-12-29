@@ -1,0 +1,57 @@
+نام فارسی برنامه
+داک مستر بلو
+
+نام انگلیسی برنامه
+DOC MASTER BLUE
+
+توضیحات کوتاه فارسی
+اسکن سند، ساخت PDF و امضا، کاملاً آفلاین و بدون تبلیغ
+
+توضیحات کوتاه انگلیسی
+Scan documents, make PDFs and sign them. Offline, no ads.
+
+توضیحات فارسی
+داک مستر بلو گوشی شما را به اسکنر جیبی تبدیل می‌کند. صفحه‌های کاغذی را با دوربین اسکن کنید یا عکس‌های موجود را وارد کنید، آن‌ها را اصلاح کنید و یک فایل PDF بسازید.
+
+امکانات این نسخه:
+- اسکنر دوربین با ثبت چندصفحه‌ای
+- وارد کردن چند تصویر از گالری
+- تشخیص تقریبی لبهٔ کاغذ و برش دستی با چهار گوشه
+- فیلترهای اصلی، خودکار، سیاه‌وسفید و خاکستری و چرخش صفحه
+- تغییر ترتیب و حذف صفحه‌ها
+- کشیدن امضا با انگشت و قرار دادن آن روی صفحه
+- ساخت PDF با اندازهٔ A4، Letter یا هم‌اندازه با تصویر و سه سطح کیفیت و حجم
+- ذخیره یا اشتراک‌گذاری PDF با پنجره‌های استاندارد اندروید
+- کتابخانهٔ اسناد روی دستگاه و بازیابی خودکار کار نیمه‌تمام
+- رابط فارسی (راست‌به‌چپ) و انگلیسی، تم روشن و تیره
+
+حریم خصوصی: برنامه مجوز اینترنت ندارد، تبلیغ و خرید درون‌برنامه‌ای ندارد و فایل‌های شما از دستگاه خارج نمی‌شود. تنها مجوز آن دوربین است و برای اسکن استفاده می‌شود. بدون آن هم می‌توانید از گالری تصویر وارد کنید.
+
+توجه: امضا در این برنامه تصویری است و امضای دیجیتال گواهی‌محور نیست.
+
+نیازمندی: اندروید ۷٫۰ یا بالاتر.
+
+سازندگان: حمید یارعلی و حامد یارعلی
+
+توضیحات انگلیسی
+DOC MASTER BLUE turns your phone into a pocket scanner. Scan paper pages with the camera or import existing photos, clean them up and export a PDF.
+
+Features in this version:
+- Camera scanner with multi-page capture
+- Import several images from the gallery
+- Approximate paper-edge detection and manual four-corner crop
+- Original, Auto, Black and White and Gray filters, plus rotate
+- Reorder and delete pages
+- Draw a signature with your finger and place it on the page
+- PDF export in A4, Letter or fit-to-image size, with three quality levels
+- Save or share the PDF with standard Android dialogs
+- On-device document library and automatic recovery of unfinished work
+- Persian (RTL) and English interface, light and dark themes
+
+Privacy: no internet permission, no ads, no in-app purchases, and your files never leave the device. The only permission is Camera, used for scanning. You can still import images from the gallery without it.
+
+Note: the signature is an image, not a certificate-based digital signature.
+
+Requires Android 7.0 or newer.
+
+Developers: Hamid Yarali and Hamed Yarali
